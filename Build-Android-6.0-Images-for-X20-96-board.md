@@ -5,7 +5,7 @@
         > cd $MYANDROID
         > tar --strip-components=1 -xzf sla.tar.gz
 
-3. In $MYANDROID, get kernel source (from [my testing repo](https://github.com/freedomtan/kernel-3.18-X20-96-board/) or [Linaro](https://builds.96boards.org/releases/helio-x20/mediatek/aosp/latest/kernel_amt.tar.gz)) and  name it as kernel-3.18 (e.g., 'git clone https://github.com/freedomtan/kernel-3.18-X20-96-board/ kernel-3.18')
+3. In $MYANDROID, get kernel source (from [Archermind's repo] (https://github.com/helio-x20/linux/tree/helio-x20), [my testing repo](https://github.com/freedomtan/kernel-3.18-X20-96-board/), or [Linaro](https://builds.96boards.org/releases/helio-x20/mediatek/aosp/latest/kernel_amt.tar.gz)) and name it as kernel-3.18 (e.g., 'git clone https://github.com/freedomtan/kernel-3.18-X20-96-board/ kernel-3.18')
 4. do something you know
 
    > source build/envsetup.sh
