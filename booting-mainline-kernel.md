@@ -11,10 +11,10 @@
 4. get Android mkbootimg binary (or build it from source code)
 5. pack the kernel and the rootfs image into boot image
 
-    > mkbootimg  --kernel Image.gz-dtb  --ramdisk ramdisk.img --cmdline "bootopt=64S3,32N2,64N2" --base 0x40000000 --kernel_offset 0x00080000 --ramdisk_offset 0x05000000 --tags_offset 0x4000000 --output  mainlineboot.img
+    > mkbootimg  --kernel arch/arm64/boot/Image.gz-dtb  --ramdisk ramdisk.img --cmdline "bootopt=64S3,32N2,64N2" --base 0x40000000 --kernel_offset 0x00080000 --ramdisk_offset 0x05000000 --tags_offset 0x4000000 --output  mainlineboot.img
 
 6. boot the board to fastboot mode (see [this document] (https://github.com/96boards/documentation/blob/master/ConsumerEdition/MediaTekX20/Installation/BoardRecovery.md) on how to boot into fastboot with xflash)
 7. flash the boot image and reboot
 
-    > fastboot flash boot mainlineboot.image; fastboot reboot
+    > fastboot flash boot mainlineboot.img; fastboot reboot
 
