@@ -1,5 +1,5 @@
 # booting mainline on the X20 96 board
-0. Some modifications to the lk (the bootloader) is necessary. The most important on is to disable an external watchdog timer (WDT). The WDT will reboot the system if it's not touched with a certain specified value. The lk binary shipped with board came with the WDT enabled, but the kernel doesn't have the driver to talk the WDT yet. 
+0. Some modifications to the lk (the bootloader) is necessary. The most important on is to disable an external watchdog timer (WDT). The WDT will reboot the system if it's not touched for a certain period of time. The lk binary shipped with board came with the WDT enabled, but the kernel doesn't have the driver to talk the WDT yet. 
 1. As time of writing, X20 (MediaTek MT6797) related code is not upstreamed yet. You need find some patches from [LKML] (https://lkml.org/) or the [linux-mediatek] (http://lists.infradead.org/pipermail/linux-mediatek/). I collected some of them for your convenience. E.g., to boot v4.9-rc1, apply patches from [4.9-rc1 branch of the patch collection] (https://github.com/freedomtan/patches-mainline-x20-96board/tree/4.9-rc1)
 2. build the kernel. Note that you need gzipped kernel and dtb appended to the end of the gzipped kernel. E.g.,
  
