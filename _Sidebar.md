@@ -1,0 +1,1 @@
+![X20 96Board](http://www.96boards.org/wp-content/uploads/2016/06/Helio-X20-side-one-500x330.png)
