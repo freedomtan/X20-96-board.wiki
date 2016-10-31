@@ -18,4 +18,6 @@
 7. Flash the boot image and reboot
 
     > fastboot flash boot mainlineboot.img; fastboot reboot
+
+
 ## Note that you should be add "maxcpus=n", where n <= 8, to kernel command line at the time of write. See [enabling big cluster] (boot-big-cluster) on how to boot cores in the big cluster.
