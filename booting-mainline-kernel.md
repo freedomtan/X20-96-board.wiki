@@ -23,4 +23,4 @@
 ## Note that you should be add "maxcpus=n", where n <= 8, to kernel command line at the time of write. See [enabling big cluster] (boot-big-cluster) on how to boot cores in the big cluster.
 
 ### other features:
-reboot: reboot via PSCI doesn't work, because ATF doesn't have proper code there. You need something like, `mmio_setbits_32(MTK_WDT_SWRST, MTK_WDT_SWRST_KEY);` to as the WDT to reboot the system. See the [patch](https://github.com/freedomtan/atf-1.0-x20/commit/3fdcf7a6b3ca84185d4a985de98ce6a4d9c5f232)
+reboot: reboot via PSCI doesn't work, because ATF doesn't have proper code there. You need something like, `mmio_setbits_32(MTK_WDT_SWRST, MTK_WDT_SWRST_KEY);` to as the WDT to reboot the system. See the [patch](https://github.com/freedomtan/atf-1.0-x20/commit/3fdcf7a6b3ca84185d4a985de98ce6a4d9c5f232) I used.
